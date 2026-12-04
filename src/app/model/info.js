@@ -7,6 +7,7 @@ import sureLimsumSS from "@/assets/images/surelipsum.jpg";
 import carepointImg from "@/assets/images/screenshot-carepoint-clinic.png";
 import healthpulseImg from "@/assets/images/screenshot-healthpulse-insights.png";
 import medstaffImg from "@/assets/images/screenshot-medstaff-pro.png";
+import vitalMetricsSS from "@/assets/images/screenshot-vitalmetrics.jpg";
 import logoImg from "@/assets/images/logo-light.png";
 
 const logo = {
@@ -38,6 +39,21 @@ const Hero = {
 }
 
 const workData = [
+    {
+        title: "VitalMetrics",
+        desc: "A health tracking application designed to help users monitor their blood pressure, weight, and workout activities, featuring role-based access control and a dedicated admin dashboard.",
+        img: vitalMetricsSS,
+        link: "https://vitalmetrics.site.je/",
+        status: "active",
+        tech: [
+            'Laravel 12',
+            'PHP',
+            'MySQL',
+            'Blade',
+            'Alpine.js',
+            'Tailwind CSS'
+        ],
+    },
     {
         title: "SureLipsum",
         desc: "Showcasing my latest work and ongoing projects, built using a mix of proven web foundations and modern frameworks.",
