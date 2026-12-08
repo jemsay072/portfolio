@@ -6,21 +6,25 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
-    "motion": "^12.12.1",
-    "next": "^16.3.4",
+    "motion": "^12.43.0",
+    "next": "^16.5.1",
     "prop-types": "^15.8.1",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
-    "eslint": "^9",
-    "eslint-config-next": "15.3.2",
-    "tailwindcss": "^4"
+    "@eslint/eslintrc": "^3.3.7",
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "allowScripts": {
+    "@tailwindcss/oxide@4.3.5": true,
+    "unrs-resolver@1.7.2": true
   }
 }

@@ -33,7 +33,7 @@ const Contact = ({isDarkMode}) => {
                 transition={{ duration: 0.7, delay: 0.5 }}
                 className={`text-center max-w-2xl mx-auto mt-5 mb-12 ${isDarkMode? '' : 'dark:text-white'}`}
             > 
-                Interested in discussing how I can help bring your ideas to life? Connect with me through my socal media or email. I'm always excited to learn about new challenges and collaborate with talented teams
+                Interested in discussing how I can help bring your ideas to life? Connect with me through my socal media or email. I&apos;m always excited to learn about new challenges and collaborate with talented teams
             </motion.p>
             {/* <p className='text-center max-w-2xl mx-auto mt-5 mb-12'> I'd love to hear from you! If you have any questions, comments or feedbacks. Please use the form below.</p>
             <form className='gap-5 max-w-2xl mx-auto'>

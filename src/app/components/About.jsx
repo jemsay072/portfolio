@@ -11,20 +11,20 @@ const About = ({isDarkMode, data}) => {
         whileInView={{opacity: 1}}
         transition={{ duration: 1 }}
         id="about" 
-        className={`w-full px-[12%] py-10 scroll-mt-20 ${isDarkMode ? 'bg-white' : 'dark:bg-stone-900'} `}
+        className="w-full px-[12%] py-10 scroll-mt-20 bg-white dark:bg-stone-900"
     >
         <div className='container mx-auto'>
             <motion.h4 
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className={`mb-2 text-center text-lg ${isDarkMode ? '' : 'dark:text-white'}`}
+                className="mb-2 text-center text-lg text-gray-900 dark:text-white"
             >Introduction</motion.h4>
             <motion.h2 
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                className={`text-5xl text-center ${isDarkMode ? '' : 'dark:text-white'}`}
+                className="text-5xl text-center dark:text-white"
             >About me</motion.h2>
             <motion.div 
                 initial={{opacity: 0}}
@@ -45,7 +45,7 @@ const About = ({isDarkMode, data}) => {
                     whileInView={{opacity: 1}}
                     transition={{ duration: 0.6, delay: 0.8 }}
                     className='flex-1 '>
-                    <p className={`mb-10 mx-w-2xl ${isDarkMode ? '' : 'dark:text-white'}`}>{data?.desc}</p>
+                    <p className="mb-10 max-w-2xl text-gray-700 dark:text-gray-300">{data?.desc}</p>
                     <motion.ul 
                         initial={{opacity: 0}}
                         whileInView={{opacity: 1}}
@@ -56,10 +56,10 @@ const About = ({isDarkMode, data}) => {
                             <motion.li
                                 whileinView={{scale:1.05}}
                                 key={ind} 
-                                className={`border-[0.5px] border-slate-200 p-6 rounded-lg  flex flex-col items-center gap-4 cursor-pointer ${isDarkMode ? 'hover:bg-slate-200' : 'dark:hover:bg-slate-700'} hover:-translate-y-1 transition-all duration-300 hover:shadow-lg`}>
-                                <span className={`text-center ${isDarkMode ? 'text-stone-800' : 'dark:text-white'}`} >{icon}</span>
-                                <h3 className={`font-semibold  ${isDarkMode ? 'text-gray-700' : 'dark:text-gray-200'}`}>{title}</h3>
-                                <p className={`text-sm ${isDarkMode ? 'text-gray-400 ' : 'dark:text-gray-100'}`}>{desc}</p>
+                                className="border-[0.5px] border-slate-200 dark:border-slate-700 p-6 rounded-lg flex flex-col items-center gap-4 cursor-pointer bg-white dark:bg-stone-800 hover:bg-slate-200 dark:hover:bg-slate-700 hover:-translate-y-1 transition-all duration-300 hover:shadow-lg">
+                                <span className="text-center text-stone-800 dark:text-white" >{icon}</span>
+                                <h3 className="font-semibold text-gray-700 dark:text-gray-200">{title}</h3>
+                                <p className={`text-sm text-gray-400 dark:text-gray-100`}>{desc}</p>
                             </motion.li>
                         ))}
                     </motion.ul>
