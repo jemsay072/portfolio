@@ -4,7 +4,7 @@ import { motion } from "motion/react"
 
 import PropTypes from 'prop-types'
 
-const About = ({isDarkMode, data}) => {
+const About = ({data}) => {
   return (
     <motion.section 
         initial={{opacity: 0}}
@@ -71,7 +71,7 @@ const About = ({isDarkMode, data}) => {
 }
 
 About.propTypes = {
-  isDarkMode: PropTypes.bool.isRequired,
+//   isDarkMode: PropTypes.bool.isRequired,
   data: PropTypes.shape({
     desc: PropTypes.string.isRequired,
     src: PropTypes.shape({

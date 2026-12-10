@@ -3,21 +3,24 @@ import "./globals.css";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
-  weight: ['400','500','600','700']
+  weight: ['400','500','600','700'],
+  variable: "--font-montserrat",
+  display: "swap"
 });
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ['400']
+  weight: ['400'],
+  variable: "--font-poppins",
+  display: "swap"
 });
 
 export const metadata = {
   title: "Jemson Sayre - Portfolio",
-  description: "",
+  description: "Explore the portfolio of Jemson Sayre, a Frontend Developer specializing in building responsive, user-focused web applications and scalable digital solutions.",
   icons: {
     icon: "/images/logo-icon-dark.png",
-    shortcut: "/favicon-16x16.png",
-    "favicon-32x32": "/favicon-32x32.png",
+    shortcut: "/images/logo-icon-dark.png",
   }
 };
 
@@ -25,7 +28,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="dark scroll-smooth">
       <body
-        className={`${montserrat.className} ${poppins.className} antialiased leading-8 overflow-x-hidden`}
+        className={`${montserrat.variable} ${poppins.variable} antialiased leading-8 overflow-x-hidden`}
       >
         {children}
       </body>

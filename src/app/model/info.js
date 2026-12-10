@@ -1,4 +1,4 @@
-import { BriefcaseBusiness, CodeXml, GraduationCap } from "lucide-react";
+import { BriefcaseBusiness, CodeXml } from "lucide-react";
 import pic from "@/assets/images/jem.jpg";
 import profile from "@/assets/images/profile-w.jpg";
 import projuno from "@/assets/images/projUno.png";

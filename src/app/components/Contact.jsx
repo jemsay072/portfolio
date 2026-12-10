@@ -2,20 +2,20 @@ import React from 'react';
 import { GithubIcon, LinkedinIcon, Mail } from 'lucide-react';
 import { motion } from "motion/react"
 
-const Contact = ({isDarkMode}) => {
+const Contact = () => {
   return (
     <motion.section 
         initial={{opacity: 0}}
         whileInView={{opacity: 1}}
         transition={{ duration: 1 }}
-        id="contact" className={`w-full px-[12%] py-10 scroll-mt-20 ${isDarkMode ? 'bg-white' : 'dark:bg-stone-900'}`}
+        id="contact" className="w-full px-[12%] py-10 scroll-mt-20 bg-white dark:bg-stone-900"
     >
         <div className='container mx-auto'>
             <motion.h4 
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className={`text-center mb-2 text-lg ${isDarkMode? '' : 'dark:text-white'}`}
+                className="text-center mb-2 text-lg text-gray-900 dark:text-white"
             >
                 Connect with me
             </motion.h4>
@@ -23,7 +23,7 @@ const Contact = ({isDarkMode}) => {
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                className={`text-center text-5xl ${isDarkMode? '' : 'dark:text-white'}`}
+                className="text-center text-5xl  text-gray-900 dark:text-white"
             >
                 Get in touch
             </motion.h2>
@@ -31,7 +31,7 @@ const Contact = ({isDarkMode}) => {
                 initial={{opacity: 0}}
                 whileInView={{ opacity: 1}}
                 transition={{ duration: 0.7, delay: 0.5 }}
-                className={`text-center max-w-2xl mx-auto mt-5 mb-12 ${isDarkMode? '' : 'dark:text-white'}`}
+                className="text-center max-w-2xl mx-auto mt-5 mb-12 text-gray-900 dark:text-white"
             > 
                 Interested in discussing how I can help bring your ideas to life? Connect with me through my socal media or email. I&apos;m always excited to learn about new challenges and collaborate with talented teams
             </motion.p>
@@ -61,7 +61,7 @@ const Contact = ({isDarkMode}) => {
                     whileInView={{ scale: 1}}
                     transition={{ delay: 0.6 }}
                     href="https://github.com/jemsay072" 
-                    className={`flex justify-center gap-1 border-2 rounded-full p-2 ${isDarkMode? 'text-stone-800 border-stone-800 hover:bg-stone-800 hover:text-white' : 'dark:text-stone-50 dark:border-stone-50 dark:hover:bg-white dark:hover:text-stone-800'} duration-500`}
+                    className="flex justify-center gap-1 border-2 rounded-full p-2 text-stone-800 border-stone-800 hover:bg-stone-800 hover:text-white dark:text-stone-50 dark:border-stone-50 dark:hover:bg-white dark:hover:text-stone-800 duration-500"
                     target='_blank' rel="noopener noreferrer"
                 >
                     <GithubIcon />

@@ -15,11 +15,6 @@ export default function Home() {
   const [isDarkMode, setIsDarkMode] = useState(true);
 
   useEffect(() => {
-    // if(localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)){
-    //   setIsDarkMode(true)
-    // }else{
-    //   setIsDarkMode(false)
-    // }
     const preferenceDarkMode = localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches);
 
     const timer = setTimeout(() => {
@@ -44,11 +39,11 @@ export default function Home() {
   return (
     <main>
       <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={infoList?.logo} />
-      <Hero isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={infoList?.Hero} />
-      <About isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={infoList?.combinedAbout} />
-      <Work isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={infoList?.workData} />
-      <Contact isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
-      <Footer isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+      <Hero data={infoList?.Hero} />
+      <About data={infoList?.combinedAbout} />
+      <Work data={infoList?.workData} />
+      <Contact />
+      <Footer />
     </main>
   );
 }

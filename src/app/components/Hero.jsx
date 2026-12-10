@@ -47,7 +47,7 @@ const Hero = ({data}) => {
               initial={{y: -20, opacity: 0}}
               whileInView={{y: 0, opacity: 1}}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className='flex items-end gap-2 text-xl md:text-2xl mb-3 text-white font-bold'
+              className='font-montserrat flex items-end gap-2 text-xl md:text-2xl mb-3 text-white font-bold'
             >
                 HI! <span>{data.name}</span> <Hand color='#ffb86a'/>
             </motion.h3>
@@ -55,7 +55,7 @@ const Hero = ({data}) => {
               initial={{y: -30, opacity: 0}}
               whileInView={{y: 0, opacity: 1}}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className='text-3xl sm:text-6xl lg:text-[66px]'>
+              className='text-3xl sm:text-6xl lg:text-[66px] font-poppins'>
                 <span style={positionStyle}>{data.position}</span> Developer
             </motion.h1>
             <motion.div 

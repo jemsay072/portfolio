@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { motion } from "motion/react"
 
 
-const Work = ({isDarkMode, data}) => {
+const Work = ({data}) => {
 
     const getExcerpt = (text, limit = 100) => {
         if(!text) return '';
