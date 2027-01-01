@@ -18,13 +18,13 @@ const About = ({data}) => {
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="mb-2 text-center text-lg text-gray-900 dark:text-white"
+                className="section-label text-center mb-2"
             >Introduction</motion.h4>
             <motion.h2 
                 initial={{y: -20, opacity: 0}}
                 whileInView={{y: 0, opacity: 1}}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                className="text-5xl text-center dark:text-white"
+                className="section-title text-center"
             >About me</motion.h2>
             <motion.div 
                 initial={{opacity: 0}}
@@ -45,7 +45,7 @@ const About = ({data}) => {
                     whileInView={{opacity: 1}}
                     transition={{ duration: 0.6, delay: 0.8 }}
                     className='flex-1 '>
-                    <p className="mb-10 max-w-2xl text-gray-700 dark:text-gray-300">{data?.desc}</p>
+                    <p className="body-text mb-10 max-w-2xl">{data?.desc}</p>
                     <motion.ul 
                         initial={{opacity: 0}}
                         whileInView={{opacity: 1}}

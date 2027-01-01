@@ -1,14 +1,14 @@
 'use client'
 import {useState, useEffect} from "react";
 import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
+import Navbar from "./components/navigation/Navbar";
 import About from "./components/About";
 import Work from "./components/Work";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-import infoList from './model/info'
-
+import info from './model/info';
+import UtilityTopbar from "./components/navigation/UtilityTopbar";
 
 export default function Home() {
 
@@ -38,10 +38,11 @@ export default function Home() {
 
   return (
     <main>
-      <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={infoList?.logo} />
-      <Hero data={infoList?.Hero} />
-      <About data={infoList?.combinedAbout} />
-      <Work data={infoList?.workData} />
+      <UtilityTopbar />
+      <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} data={info?.logo} />
+      <Hero data={info?.Hero} />
+      <About data={info?.combinedAbout} />
+      <Work data={info?.workData} />
       <Contact />
       <Footer />
     </main>

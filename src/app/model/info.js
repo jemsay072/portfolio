@@ -10,6 +10,14 @@ import medstaffImg from "@/assets/images/screenshot-medstaff-pro.png";
 import vitalMetricsSS from "@/assets/images/screenshot-vitalmetrics.jpg";
 import logoImg from "@/assets/images/logo-light.png";
 
+const contactInfo = {
+    email: "YOUR_EMAIL_HERE",
+    social: {
+        linkedin: "https://www.linkedin.com/in/jemsay07/",
+        github: "https://github.com/jemsay072",
+    },
+};
+
 const logo = {
     src: logoImg,
     alt: 'Jemson Sayre Logo',
@@ -187,5 +195,5 @@ const combinedAbout = {
 
  // Seasoned Web Developer with 13 years of experience crafting high-performance, user-focused applications. My expertise is deeply rooted in frontend architecture, specializing in HTML, CSS, JavaScript, and React, while actively integrating TypeScript and Next.js into my modern workflow. Adept at connecting APIs and backed by solid foundations in PHP and Laravel, I combine over a decade of core web engineering with a strong drive for modern frontend solutions.
 
-const info = {logo, Hero, workData, infoList, combinedAbout};
+const info = { contactInfo, logo, Hero, workData, infoList, combinedAbout };
 export default info;
